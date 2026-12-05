@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Charles is a Staff Data Scientist at Glass Lewis, where he builds AI tools that turn messy documents into structured data. Before that, he did product analytics at Instagram and Zynga, and consulting at EY and KPMG. He also teaches data science in the [Master of Mathematical Finance program](https://www.mmf.utoronto.ca/) at the University of Toronto.
+Charles is a Lead AI Engineer at Zafin. Before that, he did product analytics at Instagram and Zynga, and consulting at EY and KPMG. He also teaches data science in the [Master of Mathematical Finance program](https://www.mmf.utoronto.ca/) at the University of Toronto.
 
 Besides work, Charles is a big fan of Pokemon and Digimon. In his free time, he also enjoys playing basketball and soccer.
 
@@ -147,7 +147,8 @@ html[data-theme="dark"] .htl-popup { box-shadow: 0 12px 32px rgba(0,0,0,0.45); }
 <div class="htl-section">
 <h3>Experience</h3>
 <div class="htl">
-  <div class="htl-item" style="--c:#1f4e8c" data-role="Staff Data Scientist" data-org="Glass, Lewis &amp; Co." data-start="2025-03" data-end="present" data-domain="glasslewis.com" data-initials="GL">
+  <div class="htl-item" style="--c:#00a3a1" data-role="Lead AI Engineer" data-org="Zafin" data-start="2026-12" data-end="present" data-domain="zafin.com" data-initials="Z"></div>
+  <div class="htl-item" style="--c:#1f4e8c" data-role="Staff Data Scientist" data-org="Glass, Lewis &amp; Co." data-start="2025-03" data-end="2026-12" data-domain="glasslewis.com" data-initials="GL">
     <ul>
       <li><b>AI Engineering:</b> Production AI apps that extract data from unstructured documents.</li>
       <li><b>Clustering:</b> K-means segmentation of funds by voting behaviour, aligned with Glass Lewis's views.</li>
