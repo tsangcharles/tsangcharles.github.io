@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Charles is a Lead AI Engineer at Zafin. Before that, he did product analytics at Instagram and Zynga, and consulting at EY and KPMG. He also teaches data science in the [Master of Mathematical Finance program](https://www.mmf.utoronto.ca/) at the University of Toronto.
+Charles is a Lead AI Engineer at Zafin. Before that, he did data science (product analytics) at Instagram and Zynga, and consulting at EY and KPMG. He also teaches data science in the [Master of Mathematical Finance program](https://www.mmf.utoronto.ca/) at the University of Toronto.
 
 Besides work, Charles is a big fan of Pokemon and Digimon. In his free time, he also enjoys playing basketball and soccer.
 
